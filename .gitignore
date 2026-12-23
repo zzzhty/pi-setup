@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+auth.json
+trust.json
+sessions/
+*.jsonl
+
+# Local test dependencies (including a symlink to an isolated install)
+node_modules

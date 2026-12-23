@@ -1,0 +1,28 @@
+{
+  "name": "review-delivery",
+  "description": "Review one candidate commit independently; return evidence for the lead, never merge.",
+  "scriptPath": "review-delivery.js",
+  "parameters": {
+    "head": {
+      "type": "string",
+      "description": "Exact candidate commit SHA",
+      "required": true
+    },
+    "criteria": {
+      "type": "string",
+      "description": "Acceptance criteria",
+      "required": true
+    },
+    "inspectModel": {
+      "type": "string",
+      "description": "Full provider/model reference for inspection, with optional effort suffix",
+      "required": true
+    },
+    "reviewModel": {
+      "type": "string",
+      "description": "Full provider/model reference for review, with optional effort suffix",
+      "required": true
+    }
+  },
+  "savedAt": "2026-12-23T02:32:00Z"
+}

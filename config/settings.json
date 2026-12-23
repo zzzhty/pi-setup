@@ -1,0 +1,29 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "cacheWarming": "off",
+  "notices": {
+    "cacheMisses": true,
+    "compactionCosts": true
+  },
+  "steeringMode": "one-at-a-time",
+  "followUpMode": "one-at-a-time",
+  "defaultProjectTrust": "ask",
+  "defaultTools": [
+    "read",
+    "bash",
+    "edit",
+    "write",
+    "grep",
+    "find",
+    "ls"
+  ],
+  "compaction": {
+    "enabled": true,
+    "reserveTokens": 32768
+  },
+  "theme": "system",
+  "enableAnalytics": false,
+  "extensions": [
+    "-builtin:mcp"
+  ]
+}

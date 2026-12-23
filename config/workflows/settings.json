@@ -1,0 +1,11 @@
+{
+  "keywordTriggerEnabled": false,
+  "defaultEffort": "off",
+  "defaultConcurrency": 2,
+  "defaultAgentRetries": 0,
+  "defaultAgentTimeoutMs": 300000,
+  "defaultTokenBudget": 120000,
+  "inheritMainModel": true,
+  "persistAgentSessions": false,
+  "providerMiddlewareExtensions": []
+}
